@@ -1,0 +1,13 @@
+# Ignorar la carpeta de dependencias de Node
+node_modules/
+
+# Ignorar archivos temporales
+*.log
+.DS_Store
+
+# Ignorar entorno virtual de Python (si existe)
+asistente_env/
+
+# Ignorar archivos generados por Ollama o Streamlit (si quedan)
+__pycache__/
+.streamlit/

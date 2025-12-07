@@ -1,0 +1,117 @@
+/* style.css - Diseño H.O.T.C.H.O. */
+body {
+    background: #0a0a0a;
+    font-family: 'Consolas', monospace;
+    color: #00e6e6; /* Cian brillante J.A.R.V.I.S. */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#app-container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(20, 30, 40, 0.7); /* Fondo semi-transparente */
+    border-radius: 15px;
+    border: 1px solid rgba(0, 150, 255, 0.3);
+    box-shadow: 0 0 40px rgba(0, 150, 255, 0.5); /* Efecto neón azul */
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    min-height: 70vh;
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(0, 150, 255, 0.2);
+    margin-bottom: 20px;
+}
+
+#app-title {
+    color: #00e6e6;
+    text-shadow: 0 0 10px #00e6e6, 0 0 20px #00e6e6;
+    font-size: 2.5em;
+    margin: 0;
+}
+
+#status {
+    color: #00aaff;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+#chat-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 15px;
+    scrollbar-color: #00e6e6 #222;
+    scrollbar-width: thin;
+}
+
+/* --- ESTILOS DE LOS MENSAJES --- */
+.message {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.assistant-message {
+    background: rgba(30, 50, 70, 0.5);
+    border-left: 4px solid #00e6e6;
+    align-self: flex-start;
+    color: #e0f8ff;
+}
+
+.user-message {
+    background: rgba(50, 40, 30, 0.5);
+    border-right: 4px solid #ffaa00;
+    align-self: flex-end;
+    margin-left: auto; /* Mover burbuja a la derecha */
+    color: #f0f0f0;
+}
+
+.user-label {
+    font-weight: bold;
+    font-size: 0.8em;
+    opacity: 0.7;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* --- FORMULARIO Y INPUT --- */
+#input-form {
+    display: flex;
+    padding-top: 20px;
+    border-top: 2px solid rgba(0, 150, 255, 0.2);
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #00aaff;
+    background: rgba(40, 60, 80, 0.6);
+    color: white;
+    border-radius: 8px 0 0 8px;
+    font-size: 1em;
+}
+
+#send-btn {
+    background: #0077cc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 0 8px 8px 0;
+    transition: background 0.3s;
+}
+
+#send-btn:hover {
+    background: #00aaff;
+}
